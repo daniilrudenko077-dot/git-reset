@@ -1,17 +1,52 @@
 html, body {
-    height:100%;
-    .sora-<uniquifier> {
+    height: 100%;
     font-family: "Sora", sans-serif;
     font-optical-sizing: auto;
-    font-weight: <400>;
+    font-weight: 400;
     font-style: normal;
 }
-    h1, h2, h3, h4, h5, h6 {
-        .poppins-medium {
-            font-family: "Poppins", sans-serif;
-            font-weight: 700;
-            font-style: normal;
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
 }
+
 img {
-    max-width: 100%
+    max-width: 100%;
+}
+
+.border_red {
+    border: 1px solid red;
+}
+
+.wrapper {
+    max-width: 1141px;
+    margin: 0 auto;
+}
+
+.main-section {
+    background-color: #F2F7FF;
+    border-radius: 32px;
+}
+
+.main-section header {
+    margin: 32px 36px;
+}
+
+.header-logo h1 {
+    font-weight: bold;
+    font-size: 32px;
+    background: linear-gradient(
+            to right bottom,
+            #3a8ef6,
+            #2f7ffd,
+            #3b6eff,
+            #5358ff,
+            #6f3afa
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
 }
