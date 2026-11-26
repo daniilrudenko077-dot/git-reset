@@ -5,8 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Doctor</title>
 
-  <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Sora:wght@100..800&display=swap" rel="stylesheet">
@@ -17,9 +15,9 @@
 <body>
 
 <section class="main-section">
-  <div class="wrapper border_red">
+  <div class="wrapper">
 
-    <header class="border_red">
+    <header>
       <div class="header-logo">
         <h1>Doctor</h1>
         <img src="./static/images/logo.svg" alt="logo">
@@ -35,8 +33,7 @@
       </nav>
 
       <button class="book-now">
-        <svg xmlns="http://www.w3.org/2000/svg"
-             width="24" height="24" viewBox="0 0 24 24">
+        <svg width="24" height="24" viewBox="0 0 24 24">
           <path d="M20 11.5a8 8 0 0 1-8 8
                     8 8 0 0 1-3.5-.8L4 20l1.3-4.5
                     A8 8 0 1 1 20 11.5Z"
@@ -51,10 +48,40 @@
     <div class="main-content">
 
       <div class="main-content-column">
+        <div class="main-content-text">
 
+          <p class="doctor-name">
+            Dr. Matthew Anderson
+          </p>
+
+          <h2>
+            A dedicated doctor<br>
+            you can trust
+          </h2>
+
+          <p class="doctor-description">
+            Lorem ipsum dolor sit amet, consectetur
+            adipiscing elit. Elementum eget vel,
+            nunc nulla feugiat. Metus ut.
+          </p>
+
+          <button class="appointment-button">
+            <svg width="24" height="24" viewBox="0 0 24 24">
+              <path d="M20 11.5a8 8 0 0 1-8 8
+                            8 8 0 0 1-3.5-.8L4 20l1.3-4.5
+                            A8 8 0 1 1 20 11.5Z"
+                    fill="none"
+                    stroke="white"
+                    stroke-width="2"/>
+            </svg>
+            Book an appointment
+          </button>
+
+        </div>
       </div>
 
       <div class="main-content-column">
+
         <img class="main-content-slide"
              src="./static/images/doctors.png" alt="doctors">
 
@@ -69,6 +96,7 @@
 
         <img class="main-content-plus-four"
              src="./static/images/small.png" alt="">
+
       </div>
 
     </div>
