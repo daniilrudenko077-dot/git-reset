@@ -32,6 +32,15 @@ img {
 
 .main-section header {
     margin: 32px 36px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
 }
 
 .header-logo h1 {
@@ -49,4 +58,110 @@ img {
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     color: transparent;
+}
+
+.header-navigate ul {
+    display: flex;
+    gap: 30px;
+}
+
+.header-navigate a {
+    text-decoration: none;
+    color: black;
+}
+
+.book-now {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 184px;
+    height: 56px;
+    border: none;
+    border-radius: 100px;
+    background: linear-gradient(
+            to right,
+            #3a8ef6,
+            #6f3afa
+    );
+    color: white;
+    font-family: "Sora", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.book-now svg {
+    display: block;
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+
+
+.main-content {
+    border: 1px solid blue;
+    margin-top: 108px;
+    display: flex;
+    width: 100%;
+}
+
+.main-content-column {
+    flex: 0 0 50%;
+    min-width: 0;
+    position: relative;
+    overflow: visible;
+}
+
+
+
+.main-content-slide {
+    width: 100%;
+    display: block;
+    background: radial-gradient(
+            circle at 45% 40%,
+            #4328ff 0%,
+            #4328ff 45%,
+            transparent 45%
+    );
+}
+
+
+
+.main-content-plus-one {
+    position: absolute;
+    left: 100px;
+    top: -28px;
+    width: 88px;
+    z-index: 2;
+}
+
+
+
+.main-content-plus-two {
+    position: absolute;
+    left: -15px;
+    top: 44%;
+    width: 44px;
+    z-index: 2;
+}
+
+
+.main-content-plus-three {
+    position: absolute;
+    right: 100px;
+    bottom: 15px;
+    width: 44px;
+    z-index: 2;
+}
+
+
+
+.main-content-plus-four {
+    position: absolute;
+    right: 20px;
+    top: 20%;
+    width: 22px;
+    z-index: 2;
 }

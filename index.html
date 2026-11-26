@@ -2,7 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Title</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor</title>
+
   <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,12 +15,14 @@
   <link rel="stylesheet" href="./static/styles/styles.css">
 </head>
 <body>
+
 <section class="main-section">
   <div class="wrapper border_red">
+
     <header class="border_red">
       <div class="header-logo">
         <h1>Doctor</h1>
-        <img src="./static/imeges/llogo.svg"  alt="logo">
+        <img src="./static/images/logo.svg" alt="logo">
       </div>
 
       <nav class="header-navigate">
@@ -30,12 +34,47 @@
         </ul>
       </nav>
 
-      <a href="#" class="book-now">
-        <img src="" alt="">
+      <button class="book-now">
+        <svg xmlns="http://www.w3.org/2000/svg"
+             width="24" height="24" viewBox="0 0 24 24">
+          <path d="M20 11.5a8 8 0 0 1-8 8
+                    8 8 0 0 1-3.5-.8L4 20l1.3-4.5
+                    A8 8 0 1 1 20 11.5Z"
+                fill="none"
+                stroke="white"
+                stroke-width="2"/>
+        </svg>
         Book Now
-      </a>
+      </button>
     </header>
+
+    <div class="main-content">
+
+      <div class="main-content-column">
+
+      </div>
+
+      <div class="main-content-column">
+        <img class="main-content-slide"
+             src="./static/images/doctors.png" alt="doctors">
+
+        <img class="main-content-plus-one"
+             src="./static/images/big.png" alt="">
+
+        <img class="main-content-plus-two"
+             src="./static/images/big.png" alt="">
+
+        <img class="main-content-plus-three"
+             src="./static/images/medium.png" alt="">
+
+        <img class="main-content-plus-four"
+             src="./static/images/small.png" alt="">
+      </div>
+
+    </div>
+
   </div>
 </section>
+
 </body>
 </html>
