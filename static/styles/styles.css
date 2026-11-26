@@ -16,9 +16,6 @@ img {
     max-width: 100%;
 }
 
-.border_red {
-    border: 1px solid red;
-}
 
 .wrapper {
     max-width: 1141px;
@@ -29,13 +26,16 @@ img {
     border-radius: 32px;
 }
 .main-section header {
-    margin: 32px 36px;
+    padding: 32px 36px;
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    gap: 24px;
 }
 .header-logo {
     position: relative;
     display: inline-block;
+    margin-right: 46px;
 }
 .header-logo img {
     position: absolute;
