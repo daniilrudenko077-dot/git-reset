@@ -59,3 +59,18 @@ img {
     -webkit-text-fill-color: transparent;
     color: transparent;
 }
+
+.header-navigate ul {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+.header-navigate a {
+    color: #031432;
+    text-decoration: none;
+    font-size: 16px;
+}
+.header-navigate a:hover,
+.header-navigate li:first-child a {
+    color: #3a8ef6;
+}
