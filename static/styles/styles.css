@@ -74,3 +74,25 @@ img {
 .header-navigate li:first-child a {
     color: #3a8ef6;
 }
+
+.header-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 16px 28px;
+    border-radius: 100px;
+    background: linear-gradient(110deg, #3a8ef6, #6f3afa);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    white-space: nowrap;
+}
+.header-button:hover {
+    opacity: 0.9;
+}
+@media (max-width: 760px) {
+    .main-section header { flex-wrap: wrap; padding: 24px; }
+    .header-navigate { order: 3; width: 100%; }
+    .header-navigate ul { flex-wrap: wrap; gap: 20px; }
+}
