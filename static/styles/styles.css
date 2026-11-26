@@ -271,3 +271,58 @@ img {
          offset-distance: 100%;
      }
  }
+
+/* Service benefits */
+.service-benefits {
+    display: flex;
+    gap: 28px;
+    max-width: 1000px;
+    margin: 88px auto 0;
+    padding: 0 24px;
+}
+
+.service-benefit {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #1475ed, #4897ef);
+    color: white;
+    box-shadow: 0 8px 24px rgba(58, 142, 246, 0.24);
+}
+
+.service-benefit:nth-child(2) {
+    flex: 1.15;
+    background: linear-gradient(135deg, #1475ed, #1979e9);
+}
+
+.service-benefit svg {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+}
+
+.service-benefit h3 {
+    font-size: 17px;
+    line-height: 1.3;
+    margin: 0 0 4px;
+    color: white;
+}
+
+.service-benefit p {
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 0;
+    color: #e5efff;
+}
+
+@media (max-width: 760px) {
+    .service-benefits {
+        flex-direction: column;
+        margin-top: 48px;
+        gap: 16px;
+    }
+}
