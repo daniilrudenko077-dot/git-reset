@@ -14,3 +14,8 @@ font-optical-sizing: auto;
 font-weight: <weight>;
 font-style: normal;
 }
+
+.poppins-medium {
+font-family: "Poppins", sans-serif;
+font-weight: 100;
+font-style: normal;

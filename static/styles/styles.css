@@ -264,7 +264,7 @@ img {
 
  @keyframes planet-orbit {
      from {
-         offset-distance: 0%;
+         offset-distance: 0;
      }
 
      to {
