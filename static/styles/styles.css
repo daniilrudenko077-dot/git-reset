@@ -176,16 +176,18 @@ img {
 
 
 
-.main-content-slide {
-    width: 100%;
-    display: block;
-    background: radial-gradient(
-            circle at 45% 40%,
-            #4328ff 0%,
-            #4328ff 45%,
-            transparent 45%
-    );
-}
+ .main-content-slide {
+     width: 100%;
+     display: block;
+
+     background: linear-gradient(
+             135deg,
+             #3A8EF6,
+             #5271FF
+     );
+
+     clip-path: circle(48% at 50% 51%);
+ }
 
 
 
@@ -201,9 +203,9 @@ img {
 
 .main-content-plus-two {
     position: absolute;
-    left: -15px;
+    left: -50px;
     top: 44%;
-    width: 44px;
+    width: 35px;
     z-index: 2;
 }
 
@@ -211,9 +213,9 @@ img {
 
 .main-content-plus-three {
     position: absolute;
-    right: 100px;
+    right: -75px;
     bottom: 15px;
-    width: 44px;
+    width: 38px;
     z-index: 2;
 }
 
@@ -221,8 +223,51 @@ img {
 
 .main-content-plus-four {
     position: absolute;
-    right: 20px;
+    right: 45px;
     top: 20%;
-    width: 22px;
+    width: 39px;
     z-index: 2;
 }
+ .main-content-plus-one,
+ .main-content-plus-two,
+ .main-content-plus-three,
+ .main-content-plus-four {
+     position: absolute;
+     top: 50%;
+     left: 50%;
+     right: auto;
+     bottom: auto;
+     offset-path: ellipse(50% 48% at 50% 50%);
+     offset-rotate: 0deg;
+     animation: planet-orbit 20s linear infinite;
+ }
+
+ .main-content-plus-one {
+     width: 88px;
+     animation-delay: 0s;
+ }
+
+ .main-content-plus-two {
+     width: 60px;
+     animation-delay: -5s;
+ }
+
+ .main-content-plus-three {
+     width: 44px;
+     animation-delay: -10s;
+ }
+
+ .main-content-plus-four {
+     width: 26px;
+     animation-delay: -15s;
+ }
+
+ @keyframes planet-orbit {
+     from {
+         offset-distance: 0%;
+     }
+
+     to {
+         offset-distance: 100%;
+     }
+ }
