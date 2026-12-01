@@ -427,7 +427,7 @@ button {
     }
 }
 
-/* MOBILE */
+
 
 @media (max-width: 760px) {
 
@@ -526,3 +526,57 @@ button {
         transition-duration: 0.01ms !important;
     }
 }
+
+
+
+.about-doctor {
+    transform: translateY(15px);
+}
+
+
+
+.about-image .about-plus {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    right: auto;
+    bottom: auto;
+
+    offset-path: ellipse(68% 65% at 50% 50%);
+    offset-rotate: 0deg;
+
+    animation: about-orbit 16s linear infinite;
+}
+
+
+
+.about-plus-one {
+    width: 55px;
+    animation-delay: 0s !important;
+}
+
+.about-plus-two {
+    width: 38px;
+    animation-delay: -4s !important;
+}
+
+.about-plus-three {
+    width: 30px;
+    animation-delay: -8s !important;
+}
+
+.about-plus-four {
+    width: 25px;
+    animation-delay: -12s !important;
+}
+
+@keyframes about-orbit {
+    from {
+        offset-distance: 0%;
+    }
+
+    to {
+        offset-distance: 100%;
+    }
+}
+
