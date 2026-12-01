@@ -580,3 +580,364 @@ button {
     }
 }
 
+
+
+/* FINAL WEBSITE SECTION */
+
+.appointment-banner {
+    max-width: 720px;
+    margin: 65px auto 90px;
+    position: relative;
+    text-align: center;
+    padding: 0 15px;
+}
+
+.banner-label {
+    color: #00A98F;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.banner-content {
+    background: linear-gradient(120deg, #3434C5, #3434B9);
+    border-radius: 18px;
+    padding: 42px 25px;
+    color: white;
+    position: relative;
+    z-index: 1;
+}
+
+.banner-content h2 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.banner-content p {
+    color: #D5D8FF;
+    font-size: 11px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.banner-button {
+    display: inline-block;
+    background: #F5F0C7;
+    color: #263B68;
+    text-decoration: none;
+    padding: 11px 22px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.banner-plus {
+    position: absolute;
+    z-index: 2;
+    width: 25px;
+}
+
+.banner-plus-1 {
+    top: 12px;
+    left: 15px;
+    width: 35px;
+}
+
+.banner-plus-2 {
+    top: 45px;
+    right: 0;
+}
+
+.banner-plus-3 {
+    bottom: -15px;
+    left: 15%;
+    width: 18px;
+}
+
+.banner-plus-4 {
+    bottom: -12px;
+    right: 12%;
+    width: 30px;
+}
+
+
+/* WHY DOCTOR */
+
+.why-doctor {
+    padding: 0 20px 90px;
+}
+
+.why-container {
+    max-width: 490px;
+    margin: 0 auto;
+    border: 1px solid #5B91E8;
+    padding: 0 0 10px;
+    text-align: center;
+}
+
+.why-label {
+    color: #00A98F;
+    font-size: 12px;
+    font-weight: 600;
+    margin: 0 0 8px;
+}
+
+.doctor-video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 2px solid #3A8EF6;
+    border-radius: 17px;
+    overflow: hidden;
+}
+
+.doctor-video iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.why-container h2 {
+    color: #031432;
+    font-size: 17px;
+    margin: 12px 10px 8px;
+}
+
+.why-description {
+    color: #8193AE;
+    font-size: 9px;
+    line-height: 1.6;
+    max-width: 420px;
+    margin: 0 auto 20px;
+    padding: 0 10px;
+}
+
+.why-benefits {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 10px;
+}
+
+.why-benefit {
+    flex: 1;
+    background: linear-gradient(120deg, #176DE0, #438CF0);
+    color: white;
+    border-radius: 8px;
+    padding: 12px 5px;
+    font-size: 9px;
+    white-space: nowrap;
+}
+
+.why-benefit span {
+    font-size: 17px;
+    vertical-align: middle;
+    margin-right: 3px;
+}
+
+
+/* REVIEWS */
+
+.reviews-section {
+    background: #F2F7FF;
+    padding: 75px 20px 95px;
+}
+
+.reviews-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.reviews-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.reviews-heading h2 {
+    color: #031432;
+    font-size: 21px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.reviews-heading p {
+    color: #8193AE;
+    font-size: 11px;
+    line-height: 1.6;
+    max-width: 440px;
+    margin: 0 auto;
+}
+
+.reviews-layout {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    flex: 1;
+}
+
+.review-card {
+    background: #FFFFFF;
+    border-radius: 14px;
+    padding: 18px;
+}
+
+.review-card > p {
+    color: #526783;
+    font-size: 10px;
+    line-height: 1.7;
+    margin: 0 0 12px;
+}
+
+.review-person {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.review-person img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.review-person h3 {
+    color: #00A98F;
+    font-size: 11px;
+    margin: 0 0 3px;
+}
+
+.review-person span {
+    color: #8193AE;
+    font-size: 9px;
+}
+
+.review-arrow {
+    border: none;
+    background: transparent;
+    color: #031432;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+/* FOOTER */
+
+.doctor-footer {
+    background: linear-gradient(120deg, #176DE0, #2362D8);
+    color: white;
+    padding: 45px 30px 20px;
+}
+
+.footer-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 35px;
+    padding-bottom: 35px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 18px;
+}
+
+.footer-brand h2 {
+    font-size: 25px;
+    color: white;
+    margin: 0;
+}
+
+.footer-brand img {
+    width: 20px;
+    filter: brightness(0) invert(1);
+}
+
+.footer-about > p {
+    font-size: 10px;
+    line-height: 1.8;
+    color: #D5E5FF;
+    margin-bottom: 18px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 16px;
+}
+
+.footer-socials a {
+    color: white;
+    font-size: 19px;
+    text-decoration: none;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.footer-links h3 {
+    color: white;
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+.footer-links a {
+    color: #D5E5FF;
+    text-decoration: none;
+    font-size: 10px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 22px;
+    text-align: center;
+    color: #D5E5FF;
+    font-size: 10px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .appointment-banner {
+        margin: 45px auto 65px;
+    }
+
+    .banner-content h2 {
+        font-size: 18px;
+    }
+
+    .why-benefits {
+        flex-direction: column;
+    }
+
+    .why-benefit {
+        white-space: normal;
+    }
+
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reviews-heading h2 {
+        font-size: 18px;
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 18px;
+    }
+}
