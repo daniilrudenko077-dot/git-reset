@@ -1162,3 +1162,40 @@ img {
         offset-distance: 100%;
     }
 }
+/* Вращение медицинских элементов в Services */
+
+.services-icon-one,
+.services-icon-two,
+.services-icon-three,
+.services-icon-four {
+    transform-origin: center;
+    animation: services-rotate 12s linear infinite;
+}
+
+/* Разная скорость и направление */
+.services-icon-one {
+    animation-duration: 14s;
+}
+
+.services-icon-two {
+    animation-duration: 18s;
+    animation-direction: reverse;
+}
+
+.services-icon-three {
+    animation-duration: 16s;
+}
+
+.services-icon-four {
+    animation-duration: 20s;
+    animation-direction: reverse;
+}
+
+@keyframes services-rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
