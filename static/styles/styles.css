@@ -1,4 +1,5 @@
- {
+
+* {
     box-sizing: border-box;
 }
 
@@ -23,13 +24,13 @@ img {
     margin: 0 auto;
 }
 
+/* MAIN SECTION */
+
 .main-section {
     background-color: #F2F7FF;
     border-radius: 32px;
     padding: 32px 0 80px;
 }
-
-
 
 .main-section header {
     margin: 0 36px;
@@ -81,7 +82,7 @@ img {
     color: #3a8ef6;
 }
 
-
+/* BUTTONS */
 
 .book-now,
 .appointment-button {
@@ -116,7 +117,7 @@ img {
     flex-shrink: 0;
 }
 
-
+/* MAIN CONTENT */
 
 .main-content {
     margin-top: 108px;
@@ -172,7 +173,6 @@ img {
     min-width: 280px;
 }
 
-
 .main-image-column {
     position: relative;
 }
@@ -180,81 +180,61 @@ img {
 .main-content-slide {
     width: 100%;
     display: block;
-
     background: linear-gradient(
             135deg,
             #3A8EF6,
             #5271FF
     );
-
     clip-path: circle(48% at 50% 51%);
 }
 
 /* ORBITING PLUS SIGNS */
 
-
-.main-content-plus-three {
-    position: absolute;
-    right: -75px;
-    bottom: 15px;
-    width: 38px;
-    z-index: 2;
-}
-
-
-
+.main-content-plus-one,
+.main-content-plus-two,
+.main-content-plus-three,
 .main-content-plus-four {
     position: absolute;
-    right: 45px;
-    top: 20%;
-    width: 39px;
-    z-index: 2;
+    top: 50%;
+    left: 50%;
+    right: auto;
+    bottom: auto;
+    offset-path: ellipse(50% 48% at 50% 50%);
+    offset-rotate: 0deg;
+    animation: planet-orbit 20s linear infinite;
 }
- .main-content-plus-one,
- .main-content-plus-two,
- .main-content-plus-three,
- .main-content-plus-four {
-     position: absolute;
-     top: 50%;
-     left: 50%;
-     right: auto;
-     bottom: auto;
-     offset-path: ellipse(50% 48% at 50% 50%);
-     offset-rotate: 0deg;
-     animation: planet-orbit 20s linear infinite;
- }
 
- .main-content-plus-one {
-     width: 88px;
-     animation-delay: 0s;
- }
+.main-content-plus-one {
+    width: 88px;
+    animation-delay: 0s;
+}
 
- .main-content-plus-two {
-     width: 60px;
-     animation-delay: -5s;
- }
+.main-content-plus-two {
+    width: 60px;
+    animation-delay: -5s;
+}
 
- .main-content-plus-three {
-     width: 44px;
-     animation-delay: -10s;
- }
+.main-content-plus-three {
+    width: 44px;
+    animation-delay: -10s;
+}
 
- .main-content-plus-four {
-     width: 26px;
-     animation-delay: -15s;
- }
+.main-content-plus-four {
+    width: 26px;
+    animation-delay: -15s;
+}
 
- @keyframes planet-orbit {
-     from {
-         offset-distance: 0;
-     }
+@keyframes planet-orbit {
+    from {
+        offset-distance: 0;
+    }
+    to {
+        offset-distance: 100%;
+    }
+}
 
-     to {
-         offset-distance: 100%;
-     }
- }
+/* SERVICE BENEFITS */
 
-/* Service benefits */
 .service-benefits {
     display: flex;
     gap: 28px;
@@ -301,413 +281,194 @@ img {
     color: #e5efff;
 }
 
-@media (max-width: 760px) {
-    .service-benefits {
-        flex-direction: column;
-        margin-top: 48px;
-        gap: 16px;
+/* SERVICES */
+
+.services {
+    padding: clamp(56px, 8vw, 104px) 0;
+    scroll-margin-top: 24px;
+}
+
+.services-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: clamp(24px, 5vw, 64px);
+    padding: 0 clamp(20px, 4vw, 36px);
+}
+
+.services-label {
+    margin-bottom: 16px;
+    color: #087d69;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.services-copy h2 {
+    margin-bottom: 16px;
+    color: #031432;
+    font-family: "Sora", sans-serif;
+    font-size: clamp(26px, 3.2vw, 36px);
+    line-height: 1.3;
+}
+
+.services-description {
+    max-width: 465px;
+    margin-bottom: 28px;
+    color: #516681;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.services-book.appointment-button {
+    min-width: 0;
+    width: fit-content;
+    max-width: 100%;
+    min-height: 56px;
+    height: auto;
+    padding: 12px 22px;
+    line-height: 1.35;
+    text-decoration: none;
+}
+
+.services-book img {
+    flex-shrink: 0;
+}
+
+.services-book:hover {
+    filter: brightness(.93);
+}
+
+.services-book:focus-visible {
+    outline: 2px solid #031432;
+    outline-offset: 4px;
+}
+
+#book-appointment {
+    scroll-margin-top: 24px;
+}
+
+/* SERVICES IMAGES */
+
+.services-art {
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    max-width: 540px;
+    aspect-ratio: 1;
+    margin-inline: auto;
+}
+
+.services-art::before,
+.services-art::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 3%;
+    border: 3px dashed #159581;
+    border-radius: 50%;
+}
+
+.services-art::after {
+    inset: 13%;
+}
+
+.services-art img {
+    position: absolute;
+    z-index: 1;
+    display: block;
+    height: auto;
+
+    /* Центрирование без конфликта с вращением */
+    translate: -50% -50%;
+    transform: none;
+}
+
+.services-circle {
+    top: 49%;
+    left: 51%;
+    width: 52%;
+}
+
+.services-figure {
+    top: 48%;
+    left: 51%;
+    width: 48%;
+}
+
+.services-panel {
+    top: 60%;
+    left: 51%;
+    width: 30%;
+}
+
+/* MEDICAL ICONS */
+
+.services-icon-one {
+    top: 16%;
+    left: 14%;
+    width: 25%;
+}
+
+.services-icon-two {
+    top: 36%;
+    left: 87%;
+    width: 16%;
+}
+
+.services-icon-three {
+    top: 89%;
+    left: 28%;
+    width: 24%;
+}
+
+.services-icon-four {
+    top: 81%;
+    left: 85%;
+    width: 18%;
+}
+
+/* ROTATING MEDICAL ICONS */
+
+.services-icon-one,
+.services-icon-two,
+.services-icon-three,
+.services-icon-four {
+    transform-origin: center;
+    animation: services-rotate 14s linear infinite;
+}
+
+.services-icon-one {
+    animation-duration: 14s;
+}
+
+.services-icon-two {
+    animation-duration: 18s;
+    animation-direction: reverse;
+}
+
+.services-icon-three {
+    animation-duration: 16s;
+}
+
+.services-icon-four {
+    animation-duration: 20s;
+    animation-direction: reverse;
+}
+
+@keyframes services-rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
     }
 }
 
- /* Services */
- .services {
-     padding: clamp(60px, 8vw, 112px) 0;
-     scroll-margin-top: 24px;
- }
-
- .services-layout {
-     display: grid;
-     grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
-     align-items: center;
-     gap: clamp(28px, 5vw, 64px);
-     box-sizing: border-box;
-     padding: 0 clamp(20px, 4vw, 36px);
- }
-
- .services-label {
-     margin-bottom: 16px;
-     color: #087d69;
-     font-size: 18px;
-     font-weight: 600;
- }
-
- .services-copy h2 {
-     max-width: 480px;
-     margin-bottom: 16px;
-     color: #031432;
-     font-family: "Sora", sans-serif;
-     font-size: clamp(26px, 3.2vw, 36px);
-     line-height: 1.3;
- }
-
- .services-description {
-     max-width: 475px;
-     margin-bottom: 28px;
-     color: #516681;
-     font-size: 16px;
-     line-height: 1.65;
- }
-
- .services-book.appointment-button {
-     box-sizing: border-box;
-     width: fit-content;
-     max-width: 100%;
-     min-height: 56px;
-     height: auto;
-     padding: 14px 24px;
-     line-height: 1.35;
-     text-decoration: none;
- }
-
- .services-book img {
-     flex-shrink: 0;
- }
-
- .services-book:hover {
-     filter: brightness(.93);
- }
-
- .services-book:focus-visible {
-     outline: 2px solid #031432;
-     outline-offset: 4px;
- }
-
- #book-appointment {
-     scroll-margin-top: 24px;
- }
-
- .services-art {
-     position: relative;
-     isolation: isolate;
-     display: grid;
-     place-items: center;
-     width: 100%;
-     max-width: 520px;
-     aspect-ratio: 1;
-     margin-inline: auto;
- }
-
- .services-art::before,
- .services-art::after {
-     position: absolute;
-     z-index: -1;
-     inset: 2%;
-     border: 3px dashed #159581;
-     border-radius: 50%;
-     content: "";
- }
-
- .services-art::after {
-     inset: 12%;
- }
-
- .services-portrait {
-     display: grid;
-     place-items: end center;
-     width: 52%;
-     aspect-ratio: 1;
-     overflow: hidden;
-     border-radius: 50%;
-     background: linear-gradient(145deg, #d2f8ec, #41cbb0);
-     box-shadow: 0 0 0 14px #eaf8f4;
- }
-
- .services-portrait img {
-     display: block;
-     width: 90%;
-     height: auto;
- }
-
- .services-icon {
-     position: absolute;
-     display: grid;
-     place-items: center;
-     width: 18%;
-     aspect-ratio: 1;
-     border-radius: 50%;
-     background: #fff;
-     font-size: clamp(26px, 5.5vw, 64px);
-     line-height: 1;
- }
-
- .services-icon-pill { top: 5%; left: 6%; transform: rotate(-12deg); }
- .services-icon-dna { top: 28%; right: 0; transform: rotate(16deg); }
- .services-icon-heart { bottom: 2%; left: 15%; }
- .services-icon-scope { right: 5%; bottom: 8%; transform: rotate(-12deg); }
-
- @media (max-width: 760px) {
-     .services-layout {
-         grid-template-columns: minmax(0, 1fr);
-     }
-
-     .services-art {
-         max-width: 400px;
-     }
- }
-
- /* Services */
- .services {
-     padding: clamp(60px, 8vw, 112px) 0;
-     scroll-margin-top: 24px;
- }
-
- .services-layout {
-     display: grid;
-     grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
-     align-items: center;
-     gap: clamp(28px, 5vw, 64px);
-     box-sizing: border-box;
-     padding: 0 clamp(20px, 4vw, 36px);
- }
-
- .services-label {
-     margin-bottom: 16px;
-     color: #087d69;
-     font-size: 18px;
-     font-weight: 600;
- }
-
- .services-copy h2 {
-     max-width: 480px;
-     margin-bottom: 16px;
-     color: #031432;
-     font-family: "Sora", sans-serif;
-     font-size: clamp(26px, 3.2vw, 36px);
-     line-height: 1.3;
- }
-
- .services-description {
-     max-width: 475px;
-     margin-bottom: 28px;
-     color: #516681;
-     font-size: 16px;
-     line-height: 1.65;
- }
-
- .services-book.appointment-button {
-     box-sizing: border-box;
-     width: fit-content;
-     max-width: 100%;
-     min-height: 56px;
-     height: auto;
-     padding: 14px 24px;
-     line-height: 1.35;
-     text-decoration: none;
- }
-
- .services-book img {
-     flex-shrink: 0;
- }
-
- .services-book:hover {
-     filter: brightness(.93);
- }
-
- .services-book:focus-visible {
-     outline: 2px solid #031432;
-     outline-offset: 4px;
- }
-
- #book-appointment {
-     scroll-margin-top: 24px;
- }
-
- .services-art {
-     position: relative;
-     isolation: isolate;
-     display: grid;
-     place-items: center;
-     width: 100%;
-     max-width: 520px;
-     aspect-ratio: 1;
-     margin-inline: auto;
- }
-
- .services-art::before,
- .services-art::after {
-     position: absolute;
-     z-index: -1;
-     inset: 2%;
-     border: 3px dashed #159581;
-     border-radius: 50%;
-     content: "";
- }
-
- .services-art::after {
-     inset: 12%;
- }
-
- .services-portrait {
-     display: grid;
-     place-items: end center;
-     width: 52%;
-     aspect-ratio: 1;
-     overflow: hidden;
-     border-radius: 50%;
-     background: linear-gradient(145deg, #d2f8ec, #41cbb0);
-     box-shadow: 0 0 0 14px #eaf8f4;
- }
-
- .services-portrait img {
-     display: block;
-     width: 90%;
-     height: auto;
- }
-
- .services-icon {
-     position: absolute;
-     display: grid;
-     place-items: center;
-     width: 18%;
-     aspect-ratio: 1;
-     border-radius: 50%;
-     background: #fff;
-     font-size: clamp(26px, 5.5vw, 64px);
-     line-height: 1;
- }
-
-    .services-icon-pill { top: 5%; left: 6%; transform: rotate(-12deg); }
-    .services-icon-dna { top: 28%; right: 0; transform: rotate(16deg); }
-    .services-icon-heart { bottom: 2%; left: 15%; }
-    .services-icon-scope { right: 5%; bottom: 8%; transform: rotate(-12deg); }
-    .service-benefit {
-        padding: 12px;
-    }
-}
-
-
-
- @media (max-width: 760px) {
-     .services-layout {
-         grid-template-columns: minmax(0, 1fr);
-     }
-
-     .services-art {
-         max-width: 400px;
-     }
- }
- /* Services */
- .services {
-     padding: clamp(56px, 8vw, 104px) 0;
-     scroll-margin-top: 24px;
- }
-
- .services-layout {
-     display: grid;
-     grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
-     align-items: center;
-     gap: clamp(24px, 5vw, 64px);
-     padding: 0 clamp(20px, 4vw, 36px);
- }
-
- .services-label {
-     margin-bottom: 16px;
-     color: #087d69;
-     font-size: 18px;
-     font-weight: 600;
- }
-
- .services-copy h2 {
-     margin-bottom: 16px;
-     color: #031432;
-     font-family: "Sora", sans-serif;
-     font-size: clamp(26px, 3.2vw, 36px);
-     line-height: 1.3;
- }
-
- .services-description {
-     max-width: 465px;
-     margin-bottom: 28px;
-     color: #516681;
-     font-size: 16px;
-     line-height: 1.65;
- }
-
- .services-book.appointment-button {
-     min-width: 0;
-     width: fit-content;
-     max-width: 100%;
-     min-height: 56px;
-     height: auto;
-     padding: 12px 22px;
-     line-height: 1.35;
-     text-decoration: none;
- }
-
- .services-book img {
-     flex-shrink: 0;
- }
-
- .services-book:focus-visible {
-     outline: 2px solid #031432;
-     outline-offset: 4px;
- }
-
- .services-art {
-     position: relative;
-     isolation: isolate;
-     width: 100%;
-     max-width: 540px;
-     aspect-ratio: 1;
-     margin-inline: auto;
- }
-
- .services-art::before,
- .services-art::after {
-     content: "";
-     position: absolute;
-     inset: 3%;
-     border: 3px dashed #159581;
-     border-radius: 50%;
- }
-
- .services-art::after {
-     inset: 13%;
- }
-
- .services-art img {
-     position: absolute;
-     z-index: 1;
-     display: block;
-     height: auto;
-     transform: translate(-50%, -50%);
- }
-
- .services-circle     { top: 49%; left: 51%; width: 52%; }
- .services-figure     { top: 48%; left: 51%; width: 48%; }
- .services-panel      { top: 60%; left: 51%; width: 30%; }
- .services-icon-one   { top: 16%; left: 14%; width: 25%; }
- .services-icon-two   { top: 36%; left: 87%; width: 16%; }
- .services-icon-three { top: 89%; left: 28%; width: 24%; }
- .services-icon-four  { top: 81%; left: 85%; width: 18%; }
-
- @media (max-width: 760px) {
-     .services-layout {
-         grid-template-columns: minmax(0, 1fr);
-     }
-
-     .services-art {
-         max-width: 400px;
-     }
- }
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-    }
-}
-
-
+/* ABOUT */
 
 .about-doctor {
     transform: translateY(15px);
 }
-
-
 
 .about-image .about-plus {
     position: absolute;
@@ -715,14 +476,10 @@ img {
     left: 50%;
     right: auto;
     bottom: auto;
-
     offset-path: ellipse(68% 65% at 50% 50%);
     offset-rotate: 0deg;
-
     animation: about-orbit 16s linear infinite;
 }
-
-
 
 .about-plus-one {
     width: 55px;
@@ -748,15 +505,14 @@ img {
     from {
         offset-distance: 0%;
     }
-
     to {
         offset-distance: 100%;
     }
 }
 
-
-
 /* FINAL WEBSITE SECTION */
+
+/* APPOINTMENT BANNER */
 
 .appointment-banner {
     max-width: 720px;
@@ -764,6 +520,7 @@ img {
     position: relative;
     text-align: center;
     padding: 0 15px;
+    overflow: visible;
 }
 
 .banner-label {
@@ -805,35 +562,48 @@ img {
     font-weight: 600;
 }
 
+/* ROTATING PLUS SIGNS AROUND SCHEDULE */
+
 .banner-plus {
     position: absolute;
+    top: 50%;
+    left: 50%;
+    right: auto;
+    bottom: auto;
     z-index: 2;
-    width: 25px;
+    offset-path: ellipse(58% 75% at 50% 50%);
+    offset-rotate: 0deg;
+    animation: schedule-orbit 16s linear infinite;
 }
 
 .banner-plus-1 {
-    top: 12px;
-    left: 15px;
     width: 35px;
+    animation-delay: 0s;
 }
 
 .banner-plus-2 {
-    top: 45px;
-    right: 0;
+    width: 25px;
+    animation-delay: -4s;
 }
 
 .banner-plus-3 {
-    bottom: -15px;
-    left: 15%;
     width: 18px;
+    animation-delay: -8s;
 }
 
 .banner-plus-4 {
-    bottom: -12px;
-    right: 12%;
     width: 30px;
+    animation-delay: -12s;
 }
 
+@keyframes schedule-orbit {
+    from {
+        offset-distance: 0%;
+    }
+    to {
+        offset-distance: 100%;
+    }
+}
 
 /* WHY DOCTOR */
 
@@ -907,7 +677,6 @@ img {
     vertical-align: middle;
     margin-right: 3px;
 }
-
 
 /* REVIEWS */
 
@@ -999,7 +768,6 @@ img {
     cursor: pointer;
 }
 
-
 /* FOOTER */
 
 .doctor-footer {
@@ -1082,6 +850,23 @@ img {
     font-size: 10px;
 }
 
+/* TABLET */
+
+@media (max-width: 760px) {
+    .service-benefits {
+        flex-direction: column;
+        margin-top: 48px;
+        gap: 16px;
+    }
+
+    .services-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .services-art {
+        max-width: 400px;
+    }
+}
 
 /* MOBILE */
 
@@ -1116,86 +901,15 @@ img {
     }
 }
 
-/* Rotating pluses around Schedule */
+/* REDUCED MOTION */
 
-.appointment-banner {
-    overflow: visible;
-}
-
-.banner-plus {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    right: auto;
-    bottom: auto;
-    z-index: 2;
-    offset-path: ellipse(58% 75% at 50% 50%);
-    offset-rotate: 0deg;
-    animation: schedule-orbit 16s linear infinite;
-}
-
-.banner-plus-1 {
-    width: 35px;
-    animation-delay: 0s;
-}
-
-.banner-plus-2 {
-    width: 25px;
-    animation-delay: -4s;
-}
-
-.banner-plus-3 {
-    width: 18px;
-    animation-delay: -8s;
-}
-
-.banner-plus-4 {
-    width: 30px;
-    animation-delay: -12s;
-}
-
-@keyframes schedule-orbit {
-    from {
-        offset-distance: 0%;
-    }
-    to {
-        offset-distance: 100%;
-    }
-}
-/* Вращение медицинских элементов в Services */
-
-.services-icon-one,
-.services-icon-two,
-.services-icon-three,
-.services-icon-four {
-    transform-origin: center;
-    animation: services-rotate 12s linear infinite;
-}
-
-/* Разная скорость и направление */
-.services-icon-one {
-    animation-duration: 14s;
-}
-
-.services-icon-two {
-    animation-duration: 18s;
-    animation-direction: reverse;
-}
-
-.services-icon-three {
-    animation-duration: 16s;
-}
-
-.services-icon-four {
-    animation-duration: 20s;
-    animation-direction: reverse;
-}
-
-@keyframes services-rotate {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
     }
 }
