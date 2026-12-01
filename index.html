@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,18 +7,155 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Sora:wght@100..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Sora:wght@100..800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="./static/styles/reset.css">
   <link rel="stylesheet" href="./static/styles/styles.css">
+
+  <style>
+      /* Services */
+      .services-section {
+          padding: clamp(56px, 8vw, 104px) 0;
+          scroll-margin-top: 24px;
+      }
+
+      .services-grid {
+          display: grid;
+          grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+          align-items: center;
+          gap: clamp(28px, 5vw, 64px);
+          box-sizing: border-box;
+          padding: 0 clamp(20px, 4vw, 36px);
+      }
+
+      .services-tag {
+          margin-bottom: 16px;
+          color: #087d69;
+          font-size: 18px;
+          font-weight: 600;
+      }
+
+      .services-content h2 {
+          margin-bottom: 16px;
+          color: #031432;
+          font-family: "Sora", sans-serif;
+          font-size: clamp(26px, 3.2vw, 36px);
+          line-height: 1.3;
+      }
+
+      .services-intro {
+          max-width: 465px;
+          margin-bottom: 28px;
+          color: #516681;
+          font-size: 16px;
+          line-height: 1.65;
+      }
+
+      .appointment-button.services-cta {
+          box-sizing: border-box;
+          width: fit-content;
+          max-width: 100%;
+          min-width: 0;
+          height: auto;
+          min-height: 56px;
+          padding: 12px 24px;
+          line-height: 1.35;
+          text-decoration: none;
+      }
+
+      .services-cta img {
+          flex-shrink: 0;
+      }
+
+      .services-cta:focus-visible {
+          outline: 2px solid #031432;
+          outline-offset: 4px;
+      }
+
+      .services-illustration {
+          position: relative;
+          isolation: isolate;
+          width: 100%;
+          max-width: 540px;
+          aspect-ratio: 1;
+          margin-inline: auto;
+      }
+
+      .services-illustration::before,
+      .services-illustration::after {
+          content: "";
+          position: absolute;
+          z-index: 0;
+          inset: 4%;
+          border: 3px dashed #159581;
+          border-radius: 50%;
+      }
+
+      .services-illustration::after {
+          inset: 13%;
+      }
+
+      .services-illustration > img {
+          position: absolute;
+          z-index: 1;
+          top: 50%;
+          left: 50%;
+          display: block;
+          height: auto;
+          transform: translate(-50%, -50%);
+      }
+
+      .services-backdrop {
+          width: 64%;
+          border-radius: 50%;
+          opacity: 0.4;
+      }
+
+      .services-halo {
+          width: 58%;
+      }
+
+      .services-blue-disc {
+          width: 50%;
+          opacity: 0.18;
+      }
+
+      .services-green-disc {
+          width: 45%;
+      }
+
+      .services-illustration > .services-orbit-dot {
+          top: 88%;
+          left: 26%;
+          width: 17%;
+      }
+
+      .services-illustration > .services-symbols {
+          top: 53%;
+          left: 46%;
+          width: 100%;
+      }
+
+      .services-xray {
+          width: 54%;
+      }
+
+      @media (max-width: 760px) {
+          .services-grid {
+              grid-template-columns: minmax(0, 1fr);
+          }
+
+          .services-illustration {
+              max-width: 400px;
+          }
+      }
+  </style>
 </head>
 <body>
 
 <section class="main-section">
   <div class="wrapper">
 
-    <!-- HEADER -->
     <header>
       <div class="header-logo">
         <h1>Doctor</h1>
@@ -29,30 +165,29 @@
       <nav class="header-navigate">
         <ul>
           <li><a href="#">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#">Services</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#services">Services</a></li>
           <li><a href="#">Contact</a></li>
         </ul>
       </nav>
 
       <button class="book-now">
         <svg width="24" height="24" viewBox="0 0 24 24">
-          <path d="M20 11.5a8 8 0 0 1-8 8 8 8 0 0 1-3.5-.8L4 20l1.3-4.5A8 8 0 1 1 20 11.5Z"
-                fill="none" stroke="white" stroke-width="2"/>
+          <path d="M20 11.5a8 8 0 0 1-8 8
+                    8 8 0 0 1-3.5-.8L4 20l1.3-4.5
+                    A8 8 0 1 1 20 11.5Z"
+                fill="none"
+                stroke="white"
+                stroke-width="2"/>
         </svg>
         Book Now
       </button>
     </header>
 
-    <!-- MAIN CONTENT -->
     <div class="main-content">
-
       <div class="main-content-column">
         <div class="main-content-text">
-
-          <p class="doctor-name">
-            Dr. Matthew Anderson
-          </p>
+          <p class="doctor-name">Dr. Matthew Anderson</p>
 
           <h2>
             A dedicated doctor<br>
@@ -65,47 +200,37 @@
             nunc nulla feugiat. Metus ut.
           </p>
 
-          <button class="appointment-button">
+          <button class="appointment-button" id="book-appointment" type="button">
             <svg width="24" height="24" viewBox="0 0 24 24">
-              <path d="M20 11.5a8 8 0 0 1-8 8 8 8 0 0 1-3.5-.8L4 20l1.3-4.5A8 8 0 1 1 20 11.5Z"
-                    fill="none" stroke="white" stroke-width="2"/>
+              <path d="M20 11.5a8 8 0 0 1-8 8
+                        8 8 0 0 1-3.5-.8L4 20l1.3-4.5
+                        A8 8 0 1 1 20 11.5Z"
+                    fill="none"
+                    stroke="white"
+                    stroke-width="2"/>
             </svg>
             Book an appointment
           </button>
-
         </div>
       </div>
 
-      <div class="main-content-column main-image-column">
-
-        <img class="main-content-slide"
-             src="./static/images/doctors.png"
-             alt="Doctors">
-
-        <img class="main-content-plus-one"
-             src="./static/images/big.png" alt="">
-
-        <img class="main-content-plus-two"
-             src="./static/images/big.png" alt="">
-
-        <img class="main-content-plus-three"
-             src="./static/images/medium.png" alt="">
-
-        <img class="main-content-plus-four"
-             src="./static/images/small.png" alt="">
-
+      <div class="main-content-column">
+        <img class="main-content-slide" src="./static/images/doctors.png" alt="doctors">
+        <img class="main-content-plus-one" src="./static/images/big.png" alt="">
+        <img class="main-content-plus-two" src="./static/images/big.png" alt="">
+        <img class="main-content-plus-three" src="./static/images/medium.png" alt="">
+        <img class="main-content-plus-four" src="./static/images/small.png" alt="">
       </div>
     </div>
 
-    <!-- SERVICE BENEFITS -->
     <div class="service-benefits">
-
       <article class="service-benefit">
-        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor"
+             stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+             aria-hidden="true">
           <circle cx="24" cy="24" r="19"/>
           <path d="M24 12v13l9 5"/>
         </svg>
-
         <div>
           <h3>24 hour service</h3>
           <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
@@ -113,11 +238,12 @@
       </article>
 
       <article class="service-benefit">
-        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor"
+             stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+             aria-hidden="true">
           <path d="M43 22v2a19 19 0 1 1-11-17"/>
           <path d="m15 23 8 8L43 11"/>
         </svg>
-
         <div>
           <h3>8 years of experience</h3>
           <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
@@ -125,105 +251,50 @@
       </article>
 
       <article class="service-benefit">
-        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor"
+             stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+             aria-hidden="true">
           <circle cx="24" cy="24" r="19"/>
           <path d="M20 13h8v7h7v8h-7v7h-8v-7h-7v-8h7z"/>
         </svg>
-
         <div>
           <h3>High quality care</h3>
           <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
         </div>
       </article>
-
     </div>
-
-    <!-- ABOUT SECTION -->
-    <section class="about-section" id="about">
-
-      <div class="about-image">
-
-        <img class="about-doctor"
-             src="./static/images/about-doctor.png"
-             alt="Doctor Matthew Anderson">
-
-        <img class="about-plus about-plus-one"
-             src="./static/images/big.png" alt="">
-
-        <img class="about-plus about-plus-two"
-             src="./static/images/medium.png" alt="">
-
-        <img class="about-plus about-plus-three"
-             src="./static/images/small.png" alt="">
-
-        <img class="about-plus about-plus-four"
-             src="./static/images/big.png" alt="">
-
-      </div>
-
-      <div class="about-content">
-
-        <p class="about-label">About me</p>
-
-        <h2>
-          A dedicated doctor with the
-          core mission to help
-        </h2>
-
-        <p class="about-description">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-          Quam proin nibh cursus at sed sagittis amet, sed.
-          Tristique id nibh lobortis nunc elementum.
-          Tellus quam adipiscing vel in tellus morbi.
-          Vulputate tortor in volutpat sodales.
-          Nullam lobortis.
-        </p>
-
-        <button class="appointment-button">
-          <svg width="24" height="24" viewBox="0 0 24 24">
-            <path d="M20 11.5a8 8 0 0 1-8 8 8 8 0 0 1-3.5-.8L4 20l1.3-4.5A8 8 0 1 1 20 11.5Z"
-                  fill="none" stroke="white" stroke-width="2"/>
-          </svg>
-          Book an Appointment
-        </button>
-
-      </div>
-
-    </section>
 
   </div>
 </section>
 
-<section class="services" id="services" aria-labelledby="services-title">
-  <div class="wrapper services-layout">
-    <div class="services-copy">
-      <p class="services-label">Services</p>
+<section class="services-section" id="services" aria-labelledby="services-title">
+  <div class="wrapper services-grid">
+    <div class="services-content">
+      <p class="services-tag">Services</p>
       <h2 id="services-title">Experienced in multiple medical practices</h2>
 
-      <p class="services-description">
+      <p class="services-intro">
         Lorem ipsum dolor sit amet, consectetur adipiscing elit.
         Egestas egestas viverra turpis habitant eu sociis fermentum felis.
       </p>
 
-      <a class="appointment-button services-book" href="#book-appointment">
+      <a class="appointment-button services-cta" href="#book-appointment">
         <img src="./static/images/message-circle.svg" alt="" width="24" height="24">
         Book an appointment
       </a>
     </div>
 
-    <div class="services-art" aria-hidden="true">
-      <div class="services-portrait">
-        <img src="./static/images/doctors.png" alt="" width="1315" height="1196">
-      </div>
-      <span class="services-icon services-icon-pill">💊</span>
-      <span class="services-icon services-icon-dna">🧬</span>
-      <span class="services-icon services-icon-heart">🫀</span>
-      <span class="services-icon services-icon-scope">🩺</span>
+    <div class="services-illustration" aria-hidden="true">
+      <img class="services-backdrop" src="./static/images/Rectangle1079.png" alt="">
+      <img class="services-halo" src="./static/images/Ellipse14.png" alt="">
+      <img class="services-blue-disc" src="./static/images/Ellipse15.png" alt="">
+      <img class="services-green-disc" src="./static/images/Ellipse16.png" alt="">
+      <img class="services-orbit-dot" src="./static/images/Ellipse18.png" alt="">
+      <img class="services-symbols" src="./static/images/Group9427.png" alt="">
+      <img class="services-xray" src="./static/images/Ellipse17.png" alt="">
     </div>
   </div>
 </section>
-
-
 
 </body>
 </html>
