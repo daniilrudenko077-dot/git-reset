@@ -593,6 +593,101 @@ img {
     width: 54%;
 }
 
+
+/* PRACTICE CARDS */
+
+.practice-cards {
+    padding: 24px 0 80px;
+}
+
+.practice-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    padding: 0 clamp(20px, 4vw, 36px);
+}
+
+.practice-card {
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 28px 24px 24px;
+    text-align: center;
+    box-shadow: 0 12px 40px rgba(58, 142, 246, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.practice-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 48px rgba(58, 142, 246, 0.14);
+}
+
+.practice-card-icon {
+    width: 120px;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+}
+
+.practice-card-icon img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.practice-card h3 {
+    margin: 0 0 10px;
+    color: #031432;
+    font-family: "Sora", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.practice-card p {
+    margin: 0 0 22px;
+    color: #6C87AE;
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 260px;
+}
+
+.practice-card-btn {
+    margin-top: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 10px 20px;
+    border-radius: 100px;
+    background: linear-gradient(90deg, #3A8EF6, #6F3AFA);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(58, 142, 246, 0.25);
+}
+
+.practice-card-btn svg,
+.practice-card-btn img {
+    flex-shrink: 0;
+    display: block;
+    object-fit: contain;
+}
+
+.practice-card-btn:hover {
+    filter: brightness(0.96);
+}
+
+.practice-card-btn:focus-visible {
+    outline: 2px solid #031432;
+    outline-offset: 3px;
+}
+
 /* ABOUT */
 
 .about-doctor {
@@ -1011,11 +1106,30 @@ img {
     .services-illustration {
         max-width: 400px;
     }
+
+    .practice-cards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
 }
 
 /* MOBILE */
 
 @media (max-width: 600px) {
+
+    .practice-cards {
+        padding-bottom: 56px;
+    }
+
+    .practice-cards-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .practice-card {
+        padding: 24px 20px 20px;
+    }
+
     .appointment-banner {
         margin: 45px auto 65px;
     }
